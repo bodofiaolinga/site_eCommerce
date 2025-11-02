@@ -4,7 +4,7 @@
  Page produit
 - Affichage du produit (image, nom, prix, description)
 - Choix de la couleur
-- Choix de la quantité (1-100)
+- Choix de la quantité 
 - Ajout au panier
 
  Panier
@@ -19,7 +19,7 @@
 - Affiche le numéro de commande
 - Message de confirmation pour l’utilisateur
 
----
+
 
  Installation
 
