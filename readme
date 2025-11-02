@@ -1,0 +1,28 @@
+
+ Fonctionnalités
+
+ Page produit
+- Affichage du produit (image, nom, prix, description)
+- Choix de la couleur
+- Choix de la quantité (1-100)
+- Ajout au panier
+
+ Panier
+- Affichage des produits ajoutés
+- Modification de la quantité
+- Suppression d'un produit
+- Calcul du total (quantité et prix)
+- Validation du formulaire (nom, prénom, email, adresse, ville)
+- Envoi de la commande au back-end (API)
+
+ Confirmation
+- Affiche le numéro de commande
+- Message de confirmation pour l’utilisateur
+
+---
+
+ Installation
+
+1. Cloner le dépôt :  
+https://github.com/bodofiaolinga/site_eCommerce.git
+Ouvrir les fichiers index.html, cart.html, confirmation.html dans un navigateur (pour tester le front-end).
